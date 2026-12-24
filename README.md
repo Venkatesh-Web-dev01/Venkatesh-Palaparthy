@@ -31,7 +31,7 @@
 ---
 ## About Me
 B.Tech Computer Science & Engineering student specializing in **Artificial Intelligence & Machine Learning** with knowledge of programming, Data Structures & Algorithms, and problem-solving. Currently developing software and machine learning projects while continuously improving my technical skills. Seeking a **Software Engineering or AI/ML Internship** to apply my technical knowledge and gain practical experience.
-- **Education:** B.Tech in CSE (AI & ML), 3rd Year — **Prasad V Potluri Siddhartha Institute of Technology (PVPSIT)**
+- **Education:** B.Tech in CSE (AI & ML), 4th Year — **Prasad V Potluri Siddhartha Institute of Technology (PVPSIT)**
 - **Location:** Kanuru, Vijayawada, Andhra Pradesh 520007, India
 - **Focus Areas:** Software Development, Artificial Intelligence & Machine Learning, Data Structures & Algorithms
 - **Seeking:** Software Engineering or AI/ML Internship opportunities
