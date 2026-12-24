@@ -1,183 +1,151 @@
-# Venkatesh-Palaparthy
+<div align="center">
 
-\<p align="center"> \<img src="assets/header.svg" width="100%" alt="Deepak Amal Winstar J Header" /> \</
-p>
+<!-- Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:2563EB&height=190&section=header&text=Venkatesh%20Palaparthy&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=B.Tech%20in%20CSE%20(AI%20%26%20ML)%20Student%20%7C%20PVPSIT&descSize=16&descAlignY=58" width="100%" alt="Venkatesh Palaparthy header banner" />
 
-\<p align="center"> \<a href="https://github.com/DeepakAmalWinstarJ"> \<img src="https://readme-typing-
-svg.demolab.com?
+<!-- Animated Tagline -->
+<a href="https://github.com/Venkatesh-Web-dev01">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=1000&color=2563EB&center=true&vCenter=true&width=680&lines=CSE+(AI+%26+ML)+Undergraduate+at+PVPSIT;Seeking+Software+Engineering+%26+AI%2FML+Internships;Building+Software+%26+Machine+Learning+Projects;Practicing+DSA+%26+Problem+Solving" alt="Animated role tagline" />
+</a>
 
-font=Fira+Code&weight=600&size=19&duration=2800&pause=1000&color=EF4444&center=true&vCenter=true&multiline=false&width=620&height=42&lines=Hi%20there!
+<br />
 
-%20I'm%20Deepak%20Amal%20Winstar%20J%20%F0%9F%91%8B;Computer%20Science%20Engineer%20%26%20Developer%20%F0%9F%8E%93;Full-
-Stack%20Web%20%26%20Mobile%20App%20Builder%20%F0%9F%92%BB;AI%2C%20Machine%20Learning%20%26%20IoT%20Innovator%20%F0%9F%A4%96;Turning%20random%20ideas%20into%20production%20code%20%E2%9A%A1"
+<!-- Profile Views -->
+<img src="https://komarev.com/ghpvc/?username=Venkatesh-Web-dev01&label=Profile%20Views&color=2563EB&style=flat-square" alt="Profile views" />
 
-width="100%" style="max-width: 620px;" alt="Typing SVG" /> \</a> \</p>
-\<p align="center"> \<a href="https://linkedin.com/in/deepakamalwinstar" target="_blank"> \<img
+<br /><br />
 
-src="https://img.shields.io/badge/LinkedIn-Connect-DC2626?style=for-the-
-badge&logo=linkedin&logoColor=white&labelColor=0a0a0a" alt="LinkedIn" /> \</a> \<a href="https://
+<!-- Quick Connect Badges -->
+<a href="https://www.linkedin.com/in/venkateshpalparthy039" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://leetcode.com/u/venkatesh_39/" target="_blank">
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=111827" alt="LeetCode" />
+</a>
+<a href="https://www.instagram.com/me_mr_nanii?knvt=ajMzYm9kc3JoMmRx" target="_blank">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+</a>
+<a href="mailto:nanipalaparthy@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
 
-instagram.com/techwin.in" target="_blank"> \<img src="https://img.shields.io/badge/Instagram-Follow-
-DC2626?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0a0a0a" alt="Instagram" /> \</
+</div>
 
-a> \<a href="https://leetcode.com/deepakamalwinstarj" target="_blank"> \<img src="https://img.shields.io/
-badge/LeetCode-Solve-DC2626?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0a0a0a"
-alt="LeetCode" /> \</a> \<a href="mailto\:deepakamalwinstarj\@gmail.com"> \<img src="https://
+---
 
-img.shields.io/badge/Email-Contact-DC2626?style=for-the-
-badge&logo=gmail&logoColor=white&labelColor=0a0a0a" alt="Email" /> \</a> \<a href="https://
+## About Me
 
-drive.google.com/file/d/1GY9lUeE9zneL9efZNbQOiWyH55UYrBXz/view?usp=sharing" target="_blank">
+B.Tech Computer Science Engineering student specializing in Artificial Intelligence & Machine Learning with knowledge of programming, Data Structures & Algorithms, and problem-solving. Currently developing software and machine learning projects while continuously improving technical skills.
 
-\<img src="https://img.shields.io/badge/Resume-Drive-DC2626?style=for-the-
-badge&logo=googledrive&logoColor=white&labelColor=0a0a0a" alt="Resume" /> \</a> \<a href="https://
+**Seeking a Software Engineering or AI/ML Internship to apply technical knowledge and gain practical experience.**
 
-github.com/DeepakAmalWinstarJ" target="_blank"> \<img src="https://img.shields.io/badge/GitHub-
-Follow-111111?style=for-the-badge&logo=github&logoColor=EF4444&labelColor=0a0a0a" alt="GitHub" />
+| Detail | Information |
+| :--- | :--- |
+| **Institution** | Prasad V Potluri Siddhartha Institute of Technology (PVPSIT) |
+| **Program** | B.Tech in CSE (AI & ML) · 3rd Year |
+| **Location** | Kanuru, Vijayawada, Andhra Pradesh 520007, India |
+| **LeetCode** | [venkatesh_39](https://leetcode.com/u/venkatesh_39/) |
+| **Contact** | [nanipalaparthy@gmail.com](mailto:nanipalaparthy@gmail.com) |
 
-\</a> \</p>
-\<p align="center"> \<img src="https://komarev.com/ghpvc/?
-username=deepakamalwinstarj&label=PROFILE%20VIEWS&color=dc2626&style=for-the-badge" alt="Profile
-Views" /> \</p>
+---
 
-\<h2 align="center"> About Me\</h2>
-\<p align="center"> \<img src="https://readme-typing-svg.demolab.com?
-font=Fira+Code&weight=500&size=15&duration=3000&pause=1000&color=F87171&center=true&vCenter=true&multiline=false&width=600&height=28&lines=Driven+by+curiosity.
-+Building+for+impact.+Coding+the+future." width="100%" style="max-width: 600px;" alt="Typing Quote" />
-\</p>
-\<p align="center"> \<img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="340"
-style="max-width: 100%; border-radius: 12px;" alt="Developer coding animation" /> \</p>
+## Technical Skills
 
-1
+### Programming Languages
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,py,cpp,c,js,ts" alt="Java, Python, C++, C, JavaScript, TypeScript" />
+</p>
 
-\<p align="center"> Hey! I'm \<b>Deepak Amal Winstar J\</b>, a passionate \<b>Computer Science
-Engineering student & developer\</b> based in India.\<br /> I specialize in architecting scalable full-stack
-web platforms, integrating embedded IoT hardware, and deploying machine learning solutions to solve
-practical real-world problems. \</p>
-\<p align="center"> \<img src="https://img.shields.io/badge/Status- _Building_%26_Shipping-111111?
+`Java` · `Python` · `C++` · `C` · `JavaScript` · `TypeScript`
 
-style=flat-square" alt="Status" /> \<img src="https://img.shields.io/badge/Degree-B.E._Computer_Science-
-DC2626?style=flat-square" alt="Degree" /> \<img src="https://img.shields.io/badge/Focus-
-Full_Stack_%26_AI-111111?style=flat-square" alt="Focus" /> \</p>
+### Frontend Development
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css,dart,java" alt="JavaScript, TypeScript, HTML/CSS, Dart, Java" />
+</p>
 
-\<p align="center"> \<b>Let's Discuss:\</b> Java, C++, JavaScript, React, Spring Boot, System Architecture
-& Git Workflows.\<br /> \<b>Philosophy:\</b> \<i>"I love turning random late-night thoughts into fully
-deployed production software!"\</i> \</p>
-\<table width="100%" border="0" align="center"> \<tr> \<td width="50%" align="center" style="padding:
-14px;"> \<h4> Flagship Project\</h4> \<p>\<a href="https://opencore-mastitis-monitor.vercel.app/"
-target="_blank">\<b>OpenCore Monitor\</b>\</a>\<br />\<sub>Dairy IoT & Anomaly Detection\</sub>\</p>
-\</td> \<td width="50%" align="center" style="padding: 14px;"> \<h4> Active Deep Dives\</h4>
-\<p>\<b>DSA & Spring Boot\</b>\<br />\<sub>React Ecosystem & System Design\</sub>\</p> \</td> \</tr>
-\<tr> \<td width="50%" align="center" style="padding: 14px;"> \<h4> Tech Creator\</h4> \<p>\<a
-href="https://www.instagram.com/techwin.in/" target="_blank">\<b>@techwin.in\</b>\</a>\<br /
->\<sub>Coding Guides & Insights\</sub>\</p> \</td> \<td width="50%" align="center" style="padding:
-14px;"> \<h4> Collaboration\</h4> \<p>\<b>AI, Web & IoT\</b>\<br />\<sub>Open to exciting new
-projects\</sub>\</p> \</td> \</tr> \</table>
+`JavaScript` · `TypeScript` · `HTML/CSS` · `Dart` · `Java`
 
-\<h2 align="center"> Featured Project Spotlight\</h2>
-\<table width="100%" border="0" align="center"> \<tr> \<td align="center" style="padding: 22px;"> \<h3>
-OpenCore Mastitis Monitor\</h3> \<p>\<i>A smart IoT & web-enabled dairy health monitoring system
-designed for early anomaly detection and real-time livestock welfare tracking.\</i>\</p> \<br /> \<p> \<a
-href="https://opencore-mastitis-monitor.vercel.app/" target="_blank"> \<img src="https://img.shields.io/
+### Backend Development
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,java,js,dart,swift,kotlin" alt="Python, Java, JavaScript, Dart, Swift, Kotlin" />
+</p>
 
-badge/Live%20Demo- %20Visit%20Platform-DC2626?style=for-the-
-badge&logo=vercel&logoColor=white&labelColor=0a0a0a" alt="Live Demo" /> \</a> \<a href="https://
+`Python` · `Java` · `JavaScript` · `Dart` · `Swift` · `Kotlin`
 
-github.com/DeepakAmalWinstarJ" target="_blank"> \<img src="https://img.shields.io/badge/
+### Databases
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,redis" alt="PostgreSQL, MySQL, SQLite, MongoDB, Redis, SQL" />
+</p>
 
-Source%20Code- %20View%20Projects-111111?style=for-the-
-badge&logo=github&logoColor=EF4444&labelColor=0a0a0a" alt="Source Code" /> \</a> \</p> \</td> \</tr>
+`PostgreSQL` · `MySQL` · `SQLite` · `MongoDB` · `Redis` · `SQL`
 
-\</table>
+### Tools & Technologies
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,linux,postman,fastapi,nodejs,flutter" alt="Git, GitHub, Docker, VS Code, Linux, Postman, FastAPI, Node.js, Flutter" />
+</p>
 
-\<h2 align="center"> LeetCode Problem Solving\</h2>
-\<p align="center">\<i>Live real-time tracker of coding challenges & algorithmic problem-solving
-milestones.\</i>\</p>
+`Git` · `GitHub` · `Docker` · `VS Code` · `Linux` · `Postman` · `FastAPI` · `Node.js` · `Flutter`
 
-2
+---
 
-\<p align="center"> \<a href="https://leetcode.com/deepakamalwinstarj/" target="_blank"> \<img
-src="https://leetcard.jacoblin.cool/deepakamalwinstarj?theme=dark&font=Karma&border=0&radius=12"
-width="100%" style="max-width: 480px;" alt="LeetCode Live Stats Card" /> \</a> \</p>
-\<p align="center"> \<a href="https://leetcode.com/deepakamalwinstarj/" target="_blank"> \<img
+## Projects
 
-src="https://img.shields.io/badge/LeetCode-Visit_Profile-FFA116?style=for-the-
-badge&logo=leetcode&logoColor=black&labelColor=0a0a0a" alt="LeetCode Profile" /> \</a> \<a
+| Project | Repository |
+| :--- | :--- |
+| **odyssey_FSD** | [Venkatesh-Web-dev01/odyssey_FSD](https://github.com/Venkatesh-Web-dev01/odyssey_FSD) |
+| **CivicX** | [Venkatesh-Web-dev01/CivicX](https://github.com/Venkatesh-Web-dev01/CivicX) |
+| **shopping_project** | [Venkatesh-Web-dev01/shopping_project](https://github.com/Venkatesh-Web-dev01/shopping_project) |
+| **Generative-AI-Travel-Itinerary-Planner** | [Venkatesh-Web-dev01/Generative-AI-Travel-Itinerary-Planner](https://github.com/Venkatesh-Web-dev01/Generative-AI-Travel-Itinerary-Planner) |
+| **fridge-chef_03** | [Venkatesh-Web-dev01/fridge-chef_03](https://github.com/Venkatesh-Web-dev01/fridge-chef_03) |
 
-href="https://leetcode.com/deepakamalwinstarj/" target="_blank"> \<img src="https://img.shields.io/badge/
+---
 
-Problems_Solved-Live_Tracker-DC2626?style=for-the-
-badge&logo=target&logoColor=white&labelColor=0a0a0a" alt="Problems Solved" /> \</a> \</p>
+## GitHub & LeetCode Statistics
 
-\<h2 align="center"> Tech Stack & Skills\</h2>
-\<p align="center">\<b>Core Programming Languages\</b>\</p> \<p align="center"> \<a href="https://
-skillicons.dev"> \<img src="https://skillicons.dev/icons?i=cpp,java,py,js,ts,html,css&theme=dark"
-width="100%" style="max-width: 420px;" alt="Languages" /> \</a> \</p>
-\<p align="center">\<b>Frontend & Mobile Development\</b>\</p> \<p align="center"> \<a href="https://
-skillicons.dev"> \<img src="https://skillicons.dev/icons?
-i=react,angular,flutter,androidstudio,tailwind,bootstrap&theme=dark" width="100%" style="max-width:
-380px;" alt="Frontend and Mobile" /> \</a> \</p>
-\<p align="center">\<b>Backend, Cloud & Databases\</b>\</p> \<p align="center"> \<a href="https://
-skillicons.dev"> \<img src="https://skillicons.dev/icons?
-i=spring,nodejs,express,mongodb,mysql,firebase,aws&theme=dark" width="100%" style="max-width:
-420px;" alt="Backend and Databases" /> \</a> \</p>
-\<p align="center">\<b>AI, Data Science, Hardware & DevOps\</b>\</p> \<p align="center"> \<a
-href="https://skillicons.dev"> \<img src="https://skillicons.dev/icons?
-i=opencv,arduino,git,github,postman,linux,figma&theme=dark" width="100%" style="max-width: 420px;"
-alt="Tools and AI" /> \</a> \</p>
+<div align="center">
 
-\<p align="center"> \<img src="https://img.shields.io/badge/pandas-0a0a0a?style=for-the-
-badge&logo=pandas&logoColor=EF4444" alt="Pandas" /> \<img src="https://img.shields.io/badge/scikit--
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Venkatesh-Web-dev01&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="GitHub Stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Venkatesh-Web-dev01&layout=compact&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Top Languages" />
 
-learn-0a0a0a?style=for-the-badge&logo=scikit-learn&logoColor=EF4444" alt="Scikit-Learn" /> \<img
-src="https://img.shields.io/badge/Seaborn-0a0a0a?style=for-the-badge&logo=python&logoColor=EF4444"
+<br /><br />
 
-alt="Seaborn" /> \<img src="https://img.shields.io/badge/Selenium-0a0a0a?style=for-the-
-badge&logo=selenium&logoColor=EF4444" alt="Selenium" /> \</p>
+<img src="https://streak-stats.demolab.com?user=Venkatesh-Web-dev01&theme=tokyonight&hide_border=true&background=0D1117&stroke=58A6FF&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub Streak" />
 
-\<h2 align="center"> GitHub Analytics & Activity\</h2>
-\<p align="center"> \<img src="https://github-readme-stats-fast.vercel.app/api?
-username=deepakamalwinstarj&show_icons=true&bg_color=0a0a0a&title_color=ef4444&text_color=f3f4f6&icon_color=ef4444&border_color=ef4444&border_radius=8"
+<br /><br />
 
-width="100%" style="max-width: 440px;" alt="GitHub Stats" /> \<img src="https://github-readme-stats-
-3
+<a href="https://leetcode.com/u/venkatesh_39/">
+  <img src="https://leetcard.jacoblin.cool/venkatesh_39?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode Stats for venkatesh_39" />
+</a>
 
-fast.vercel.app/api/top-langs/?
-username=deepakamalwinstarj&layout=compact&bg_color=0a0a0a&title_color=ef4444&text_color=f3f4f6&border_color=ef4444&border_radius=8"
-width="100%" style="max-width: 350px;" alt="Top Languages" /> \</p>
-\<p align="center"> \<img src="https://github-readme-streak-stats.herokuapp.com/?
-user=deepakamalwinstarj&theme=blood&hide_border=false&border=ef4444&background=0a0a0a&ring=ef4444&fire=ef4444&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ef4444&sideLabels=ef4444&dates=999999"
-width="100%" style="max-width: 480px;" alt="GitHub Streak" /> \</p>
-\<p align="center"> \<img src="assets/quote.svg" width="100%" style="max-width: 720px;" alt="Code and
-Art Quote" /> \</p>
+</div>
 
-\<h2 align="center"> Contribution Journey\</h2>
+---
 
-\<p align="center"> \<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-
-grid-snake-dark.svg" width="100%" alt="Snake Animation" /> \</p>
+## Connect With Me
 
-\<h2 align="center"> Let's Connect & Collaborate\</h2>
-\<p align="center">\<i>Whether you want to discuss system architecture, explore open-source
-collaboration, or just say hello — my inbox is always open!\</i>\</p>
-\<table border="0" align="center"> \<tr> \<td align="center" width="220" style="padding: 16px;"> \<a
-href="https://www.linkedin.com/in/deepakamalwinstar/" target="_blank"> \<img src="https://skillicons.dev/
-icons?i=linkedin" width="60" height="60" alt="LinkedIn" /> \<br />\<br /> \<img src="https://img.shields.io/
+<div align="center">
 
-badge/LinkedIn-Connect-DC2626?style=for-the-
-badge&logo=linkedin&logoColor=white&labelColor=0a0a0a" alt="LinkedIn" /> \</a> \<br />
+If you would like to collaborate on a project or discuss internship opportunities, feel free to reach out.
 
-\<sub>\<b>Professional Network\</b>\</sub> \</td> \<td align="center" width="220" style="padding:
-16px;"> \<a href="https://www.instagram.com/techwin.in/" target="_blank"> \<img src="https://
-skillicons.dev/icons?i=instagram" width="60" height="60" alt="Instagram" /> \<br />\<br /> \<img
+<br />
 
-src="https://img.shields.io/badge/Instagram-@techwin.in-DC2626?style=for-the-
-badge&logo=instagram&logoColor=white&labelColor=0a0a0a" alt="Instagram" /> \</a> \<br />
+<a href="https://github.com/Venkatesh-Web-dev01" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+<a href="https://www.linkedin.com/in/venkateshpalparthy039" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://leetcode.com/u/venkatesh_39/" target="_blank">
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=111827" alt="LeetCode" />
+</a>
+<a href="https://www.instagram.com/me_mr_nanii?knvt=ajMzYm9kc3JoMmRx" target="_blank">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+</a>
+<a href="mailto:nanipalaparthy@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
 
-\<sub>\<b>Articles & Tech Guides\</b>\</sub> \</td> \<td align="center" width="220" style="padding:
-16px;"> \<a href="mailto\:deepakamalwinstarj\@gmail.com"> \<img src="https://skillicons.dev/icons?
+<!-- Footer Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:1E3A8A,100:0F172A&height=100&section=footer" width="100%" alt="Footer wave banner" />
 
-i=gmail" width="60" height="60" alt="Gmail" /> \<br />\<br /> \<img src="https://img.shields.io/badge/Email-
-Contact_Me-DC2626?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0a0a" alt="Email" />
-
-\</a> \<br /> \<sub>\<b>Direct Collaboration\</b>\</sub> \</td> \</tr> \</table>
-\<p align="center"> \<img src="assets/footer.svg" width="100%" alt="Footer" /> \</p>
+</div>
