@@ -2,6 +2,7 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Venkatesh%20Palaparthy&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=38&desc=B.Tech%20CSE%20(AI%20%26%20ML)%20%7C%203rd%20Year%20%7C%20PVPSIT&descAlignY=58&descSize=16" width="100%" alt="Venkatesh Palaparthy " />
 </div>
+
 <!-- Typing Animation -->
 <div align="center">
   <a href="https://github.com/Venkatesh-Web-dev01">
@@ -27,13 +28,6 @@
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </div>
-
-- **Education:** B.Tech in CSE (AI & ML), 4th Year — **Prasad V Potluri Siddhartha Institute of Technology (PVPSIT)**
-- **Location:** Kanuru, Vijayawada, Andhra Pradesh 520007, India
-- **Focus Areas:** Software Development, Artificial Intelligence & Machine Learning, Data Structures & Algorithms
-- **Seeking:** Software Engineering or AI/ML Internship opportunities
-- **Reach Me:** [nanipalaparthy@gmail.com](mailto:nanipalaparthy@gmail.com)
----
 
 ## Tech Stack & Skills
 ### Programming Languages
