@@ -3,6 +3,16 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Venkatesh%20Palaparthy&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=38&desc=B.Tech%20CSE%20(AI%20%26%20ML)%20%7C%203rd%20Year%20%7C%20PVPSIT&descAlignY=58&descSize=16" width="100%" alt="Venkatesh Palaparthy " />
 </div>
 
+## About Me
+
+I'm **Venkatesh Palaparthy**, a 3rd-year B.Tech Computer Science & Engineering (AI & ML) student at **PVPSIT, Vijayawada**. I focus on data structures, algorithms, and problem-solving, and I build interfaces across web and mobile using JavaScript, TypeScript, HTML/CSS, and Dart alongside Java, Python, C++, and C.
+
+Currently, I'm looking for **Software Engineering** and **AI/ML internship** opportunities where I can contribute to reliable codebases, learn from experienced teams, and ship practical products.
+
+- **Connect:** [GitHub](https://github.com/Venkatesh-Web-dev01) · [LinkedIn](https://www.linkedin.com/in/venkateshpalparthy039) · [LeetCode](https://leetcode.com/u/venkatesh_39/)
+- **Email:** nanipalaparthy@gmail.com
+
+
 <!-- Typing Animation -->
 <div align="center">
   <a href="https://github.com/Venkatesh-Web-dev01">
