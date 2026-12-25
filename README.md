@@ -11,16 +11,6 @@
 </div>
 <br />
 
-## About Me
-
-I'm **Venkatesh Palaparthy**, a 3rd-year B.Tech Computer Science & Engineering (AI & ML) student at **PVPSIT, Vijayawada**. I focus on data structures, algorithms, and problem-solving, and I build interfaces across web and mobile using JavaScript, TypeScript, HTML/CSS, and Dart alongside Java, Python, C++, and C.
-
-Currently, I'm looking for **Software Engineering** and **AI/ML internship** opportunities where I can contribute to reliable codebases, learn from experienced teams, and ship practical products.
-
-- **Connect:** [GitHub](https://github.com/Venkatesh-Web-dev01) · [LinkedIn](https://www.linkedin.com/in/venkateshpalparthy039) · [LeetCode](https://leetcode.com/u/venkatesh_39/)
-- **Email:** nanipalaparthy@gmail.com
-
-
 <div align="center">
   <a href="https://github.com/Venkatesh-Web-dev01" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
@@ -38,6 +28,16 @@ Currently, I'm looking for **Software Engineering** and **AI/ML internship** opp
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </div>
+
+## About Me
+
+I'm **Venkatesh Palaparthy**, a 3rd-year B.Tech Computer Science & Engineering (AI & ML) student at **PVPSIT, Vijayawada**. I focus on data structures, algorithms, and problem-solving, and I build interfaces across web and mobile using JavaScript, TypeScript, HTML/CSS, and Dart alongside Java, Python, C++, and C.
+
+Currently, I'm looking for **Software Engineering** and **AI/ML internship** opportunities where I can contribute to reliable codebases, learn from experienced teams, and ship practical products.
+
+- **Connect:** [GitHub](https://github.com/Venkatesh-Web-dev01) · [LinkedIn](https://www.linkedin.com/in/venkateshpalparthy039) · [LeetCode](https://leetcode.com/u/venkatesh_39/)
+- **Email:** nanipalaparthy@gmail.com
+
 
 ## Tech Stack & Skills
 ### Programming Languages
