@@ -119,7 +119,7 @@ Currently, I'm looking for **Software Engineering** and **AI/ML internship** opp
 ## LeetCode Statistics
 <div align="center">
   <a href="https://leetcode.com/u/venkatesh_39/" target="_blank">
-    <img src="https://leetcard.jacoblin.cool/venkatesh_39?theme=deep dark&ext=heatmap" alt="LeetCode Stats for venkatesh_39" />
+    <img src="https://leetcard.jacoblin.cool/venkatesh_39?theme=dark&ext=heatmap" alt="LeetCode Stats for venkatesh_39" />
   </a>
 </div>
 ---
