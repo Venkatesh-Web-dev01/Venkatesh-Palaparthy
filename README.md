@@ -31,7 +31,7 @@
 
 ## About Me
 
-I'm **Venkatesh Palaparthy**, a B.Tech Computer Science & Engineering (AI & ML) student at **PVPSIT, Vijayawada**. I focus on data structures, algorithms, and problem-solving, and I build interfaces across web and mobile using JavaScript, TypeScript, HTML/CSS, and Dart alongside Java, Python, C++, and C.
+I'm **Venkatesh Palaparthy**, a B.Tech Computer Science & Engineering (AI & ML) student at **PVPSIT, Vijayawada**. I focus on data structures, algorithms, and problem-solving, and i'm everyday practicing DSA, and I build interfaces across web and mobile using JavaScript, TypeScript, HTML/CSS, and Dart alongside Java, Python, C++, and C.
 
 Currently, I'm looking for **Software Engineering** and **AI/ML internship** opportunities where I can contribute to reliable codebases, learn from experienced teams, and ship practical products.
 
